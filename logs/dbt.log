@@ -1,0 +1,64 @@
+[0m20:41:46.238035 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000248403CA510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002483DF496D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000024842DB7890>]}
+
+
+============================== 20:41:46.242965 | a01a64be-0733-4a0c-ac25-297326d6a7a6 ==============================
+[0m20:41:46.242965 [info ] [MainThread]: Running with dbt=1.12.8
+[0m20:41:46.243511 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Antonio Cesar\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m20:41:46.283375 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Antonio Cesar\.dbt
+[0m20:42:26.708792 [debug] [MainThread]: Starter project path: C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\dbt\include\starter_project
+[0m20:42:26.732900 [info ] [MainThread]: Setting up your profile.
+[0m20:43:32.598545 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158C988A510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158C74096D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158CC277890>]}
+
+
+============================== 20:43:32.602948 | 5377547a-f71c-4c17-a292-fb4aef79e46b ==============================
+[0m20:43:32.602948 [info ] [MainThread]: Running with dbt=1.12.8
+[0m20:43:32.603517 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Antonio Cesar\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt init dbt_combustiveis', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m20:43:32.623522 [info ] [MainThread]: A project called dbt_combustiveis already exists here.
+[0m20:43:32.624334 [debug] [MainThread]: Command `dbt init` succeeded at 20:43:32.624228 after 0.17 seconds
+[0m20:43:32.624592 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158CC111220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158CC33C710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000158CC2AA360>]}
+[0m20:43:32.624857 [debug] [MainThread]: Flushing usage events
+[0m20:43:33.261749 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:55:36.878269 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E6A6FA510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E682796D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E6D0E7890>]}
+
+
+============================== 20:55:36.884041 | a45a288f-6a81-4684-a27d-e2c09d6c84bf ==============================
+[0m20:55:36.884041 [info ] [MainThread]: Running with dbt=1.12.8
+[0m20:55:36.884729 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Antonio Cesar\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init dbt_combustiveis', 'log_path': 'logs'}
+[0m20:55:36.904942 [debug] [MainThread]: Starter project path: C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\dbt\include\starter_project
+[0m20:55:36.920586 [info ] [MainThread]: Setting up your profile.
+[0m20:56:06.977051 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m20:56:06.977448 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m20:56:06.977644 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m20:57:07.652574 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+
+[0m20:57:07.655634 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\dbt\cli\requires.py", line 198, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\dbt\cli\requires.py", line 144, in wrapper
+    return func(*args, **kwargs)
+  File "C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\dbt\cli\main.py", line 504, in init
+    results = task.run()
+  File "C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\dbt\task\init.py", line 363, in run
+    self.setup_profile(profile_name)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\dbt\task\init.py", line 265, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\dbt\task\init.py", line 182, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\dbt\task\init.py", line 166, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+  File "C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\dbt\task\init.py", line 116, in generate_target_from_input
+    numeric_choice = click.prompt(prompt_msg, type=click.INT)
+  File "C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\click\termui.py", line 262, in prompt
+    value = prompt_func(prompt)
+  File "C:\pipeline-de-dados-publicos\.venv\Lib\site-packages\click\termui.py", line 245, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m20:57:07.656946 [debug] [MainThread]: Command `dbt init` failed at 20:57:07.656810 after 90.94 seconds
+[0m20:57:07.657314 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E73DF5220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E70A0C830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019E73DE7AC0>]}
+[0m20:57:07.657749 [debug] [MainThread]: Flushing usage events
+[0m20:57:08.130692 [debug] [MainThread]: An error was encountered while trying to flush usage events
